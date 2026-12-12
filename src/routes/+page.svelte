@@ -51,6 +51,31 @@
             );
         box-shadow: inset 0 24px 40px rgba(0, 0, 0, 0.28), inset 0 -24px 40px rgba(0, 0, 0, 0.3);
     }
+
+    .treasure-logo-text {
+        font-family: 'Luckiest Guy', cursive;
+        font-weight: 900;
+        line-height: 0.82;
+        letter-spacing: 0.015em;
+        color: #FFB400;
+        -webkit-text-stroke: clamp(2px, 0.35vw, 5px) #48221A;
+        paint-order: stroke fill;
+        text-shadow:
+            3px 6px 0 #48221A,
+            6px 10px 0 rgba(72, 34, 26, 0.45),
+            0 14px 18px rgba(27, 45, 72, 0.35);
+        transform: rotate(-1deg);
+    }
+
+    .treasure-logo-text span {
+        display: block;
+        transform: skew(-4deg);
+    }
+
+    .treasure-logo-text span:last-child {
+        margin-top: 0.08em;
+        font-size: 0.82em;
+    }
 </style>
 <main class="w-full">
     <section class="relative bg-[url('/assets/hero.png')] bg-cover bg-center min-h-screen flex flex-col">
@@ -125,7 +150,10 @@
             <div class="max-w-3xl text-center px-4">
                 <h1 class="text-4xl md:text-3xl lg:text-4xl font-extrabold text-[#EC3750] drop-shadow-[0_8px_20px_rgba(0,0,0,0.45)]">Hack Club Presents</h1>
                 <div class="my-6">
-                    <img alt="Treasure Hunt" src="/assets/Text-logo (two lines).webp" class="mx-auto mt-4 w-48 md:w-182 drop-shadow-lg sm:w-150" />
+                    <div class="treasure-logo-text mx-auto flex flex-col items-center text-[clamp(3.5rem,12vw,7.5rem)]" role="img" aria-label="Treasure Hunt">
+                        <span>TREASURE</span>
+                        <span>HUNT</span>
+                    </div>
                 </div>
                 <p class="text-[#FFB400] text-2xl sm:text-3xl" style="font-family: 'Luckiest Guy', cursive; -webkit-text-stroke: 2px #48221a;">Complete Journeys and Win Awesome Prizes!</p>
             </div>
